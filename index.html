@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time table</title>
+
+    <!-- font family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@1,14..32,700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Manrope:wght@200..800&family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- css file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onLoad="onLoad()">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="app.js"></script>
+
+    <!-- main content -->
+    <main class="timetable">
+        <!-- header -->
+        <header class="timetable__header">
+            <h1 class="tt_heading">Time Table</h1>
+            <div class="header_right">
+
+            </div>
+        </header>
+
+        <!-- time table main content -->
+        <section class="timetable_content">
+
+            <table class="timetable_body">
+
+                <thead style="border-bottom: 2px solid #e5e5e5;" id="table-header">
+                    <!-- <tr>
+                        <th class="date-slot">Time</th>
+                        <th>
+                            <h1 class="date-slot">12</h1>
+                            <p class="day-slot">Monday</p>
+                        </th>
+                        <th>
+                            <h1 class="date-slot">13</h1>
+                            <p class="day-slot">Tuesday</p>
+                        </th>
+                        <th>
+                            <h1 class="date-slot">14</h1>
+                            <p class="day-slot">Wednesday</p>
+                        </th>
+                        <th>
+                            <h1 class="date-slot">15</h1>
+                            <p class="day-slot">Thursday</p>
+                        </th>
+                        <th>
+                            <h1 class="date-slot">16</h1>
+                            <p class="day-slot">Friday</p>
+                        </th>
+                        <th>
+                            <h1 class="date-slot">17</h1>
+                            <p class="day-slot">Saturday</p>
+                        </th>
+                        <th>
+                            <h1 class="date-slot">18</h1>
+                            <p class="day-slot">Sunday</p>
+                        </th>
+                    </tr> -->
+                </thead>
+
+
+
+                <tbody class="timetable_body_content" id="table-content">
+
+                    <!-- <tr style="border-bottom: 2px solid #e5e5e5;">
+                        <th class="time_slot">6:00 AM - <br>
+                            7:00 AM</th>
+                        <td>
+                            <button class="add-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="#ccc" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-plus preview-icon">
+                                    <path d="M5 12h14" />
+                                    <path d="M12 5v14" />
+                                </svg>
+                            </button>
+                        </td>
+                        <td>
+                            <button class="add-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="#ccc" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-plus preview-icon">
+                                    <path d="M5 12h14" />
+                                    <path d="M12 5v14" />
+                                </svg>
+                            </button>
+                        </td>
+                        <td>
+                            <button class="add-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="#ccc" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-plus preview-icon">
+                                    <path d="M5 12h14" />
+                                    <path d="M12 5v14" />
+                                </svg>
+                            </button>
+                        </td>
+                        <td>
+                            <button class="add-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="#ccc" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-plus preview-icon">
+                                    <path d="M5 12h14" />
+                                    <path d="M12 5v14" />
+                                </svg>
+                            </button>
+                        </td>
+                        <td>
+                            <button class="add-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="#ccc" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-plus preview-icon">
+                                    <path d="M5 12h14" />
+                                    <path d="M12 5v14" />
+                                </svg>
+                            </button>
+                        </td>
+                        <td>
+                            <button class="add-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="#ccc" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-plus preview-icon">
+                                    <path d="M5 12h14" />
+                                    <path d="M12 5v14" />
+                                </svg>
+                            </button>
+                        </td>
+                        <td>
+                            <button class="add-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="#ccc" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-plus preview-icon">
+                                    <path d="M5 12h14" />
+                                    <path d="M12 5v14" />
+                                </svg>
+                            </button>
+                        </td>
+                    </tr> -->
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,204 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    font-family: "Mona Sans", sans-serif;
+}
+
+body {
+    background-color: #FBF9F7;
+    height: 100vh;
+    overflow: hidden;
+    padding: 16px;
+}
+
+.timetable {
+    height: calc(100vh - 16px);
+    /* border-radius: 1rem; */
+    /* border: 1px solid #D2D0D0; */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    /* background-color: #FBF9F7; */
+    /* box-shadow: 0 4px 18px rgb(17 24 39 / 8%); */
+
+}
+
+.tt_heading {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #3d3d4e;
+}
+
+.timetable_content {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    padding: 20px;
+    /* padding-left: 0px; */
+    background-color: #F5F3F3;
+    border-radius: 1rem;
+    box-shadow: 0 4px 18px rgb(17 24 39 / 8%);
+    border: 1px solid #D2D0D0;
+
+    overflow: hidden;
+}
+
+/* Table */
+.timetable_body {
+    width: 100%;
+    height: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+/* Header */
+.timetable_body thead {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+/* Scrollable body */
+.timetable_body_content {
+    display: block;
+    height: calc(100% - 55px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.timetable_body_content tr {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+.timetable_body th {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 18px 10px;
+    text-align: center;
+}
+
+.timetable_body td {
+    height: 90px;
+    padding: 8px;
+    /* border: 1px solid #e5e5e5; */
+    vertical-align: top;
+}
+
+
+.time_slot {
+    font-family: "Mona Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 200;
+    color: #3D3D4E;
+    text-align: center;
+    line-height: 1.5;
+    vertical-align: middle;
+    padding: 12px 8px;
+    white-space: nowrap;
+}
+
+
+.date-slot {
+    font-family: "Mona Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #333333;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.day-slot {
+    font-family: "Mona Sans", sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    color: #333333;
+    text-align: center;
+    line-height: 1.4;
+}
+
+
+.add-item {
+    background-color: #f9f9f9;
+    border: 2px dashed #ccc !important;
+    margin: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    cursor: pointer;
+    width: 100px;
+    height: 100px;
+    margin: 0 auto;
+}
+
+.add-item:hover {
+    border-color: rgb(123, 123, 138) !important;
+}
+
+
+.add-item svg {
+    width: 18px;
+    height: 18px;
+}
+
+
+
+
+
+/* Scrollbar styling */
+
+.timetable_body_content::-webkit-scrollbar {
+    width: 6px;
+}
+
+
+.timetable_body_content::-webkit-scrollbar-thumb {
+    background: #999999;
+    border-radius: 10px;
+}
+
+/* .timetable_body_content::-webkit-scrollbar-thumb:hover {
+    background: #777777;
+} */
+
+/* .timetable_body_content::-webkit-scrollbar-button {
+    display: none;
+} */
+button {
+    outline: none;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+
+/* Responsive */
+@media (max-width: 992px) {
+    .timetable_content {
+        overflow-x: auto;
+    }
+    .timetable_body {
+        min-width: 950px;
+    }
+   
+}
+@media (max-width: 768px) {
+    .timetable_content {
+        padding: 10px;
+        overflow-x: auto;
+    }
+    .timetable_body_content {
+        overflow-y: auto;
+    }
+}
